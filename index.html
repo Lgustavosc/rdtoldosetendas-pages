@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RD Toldos e Tendas | Campo Grande MS</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="container">
+            <span><i class="fas fa-map-marker-alt"></i> Rua Lagoa Grande, 82 - Campo Grande/MS</span>
+            <span><i class="fas fa-phone"></i> (67) 3386-0909</span>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container header-flex">
+            <div class="logo">
+                <img src="img/img_1_1767489410006.jpg" alt="RD Toldos">
+                <div class="logo-text">RD <span>Toldos e Tendas</span></div>
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#servicos">Produtos</a></li>
+                    <li><a href="javascript:void(0)" onclick="enviarWhatsapp()" class="btn-cta-nav">Orçamento Grátis</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Qualidade em Coberturas em Mato Grosso do Sul</h2>
+                <p>Venda, aluguel e projetos sob medida em toldos e tendas.</p>
+                <div class="hero-btns">
+                    <a onclick="enviarWhatsapp()" class="btn-principal">
+                        <i class="fab fa-whatsapp"></i> Chamar no WhatsApp
+                    </a>
+                    <a href="tel:6733860909" class="btn-secundario">Ligar para Fixo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="container">
+        <div class="section-title">
+            <h2>Nossos Serviços</h2>
+            <p>O que a RD Toldos e Tendas oferece para você</p>
+        </div>
+
+        <div class="grid">
+
+            <!-- CARD 1 -->
+            <article class="card">
+                <div class="carousel">
+                    <div class="carousel-inner" id="carousel-venda">
+                        <img src="img/IMG_2832.png" class="active">
+                        <img src="img/f19df6dc-9df7-4391-8483-3e2ce7952402.jpg">
+                        <img src="img/IMG_2840.png">
+                        <img src="img/e1d98716-6035-498a-8fd3-26bde46b04f2.jpg">
+                        <img src="img/3dcc20dc-d85b-4ba8-adcf-41c628037547.jpg">
+                    </div>
+
+                    <button class="prev" onclick="moveSlide(-1,'carousel-venda')">&#10094;</button>
+                    <button class="next" onclick="moveSlide(1,'carousel-venda')">&#10095;</button>
+                </div>
+
+                <h3>Venda de Toldos</h3>
+                <p>
+                    Toldos articulados, fixos e retráteis com materiais de alta resistência.
+                </p>
+            </article>
+
+
+            <!-- CARD 2 -->
+            <article class="card">
+                <div class="carousel">
+                    <div class="carousel-inner" id="carousel-aluguel">
+                        <img src="img/d0e44b28-d2a4-47d0-ab1b-07d30783260a.jpg" class="active">
+                        <img src="img/1faee28c-d365-4b40-b15d-edc8eb4a7176.jpg">
+                        <img src="img/7e48882c-104f-49f7-95e3-206c2906d7ef.jpg">
+                        <img src="img/2059d8f3-0453-454c-83da-0faad0660ee0.jpg">
+                        <img src="img/52858ea7-4818-428a-bd72-8de606c5e724.jpg">
+                        <img src="img/36528948-8bc9-499b-ac41-360e3d64a91a.jpg">
+                        <img src="img/b3add3be-cf73-4e3d-8835-59f7fe14ab37.jpg">
+                        <img src="img/b05ae923-6dc6-4d51-9288-b774a75d51f8.jpg">
+                        <img src="img/c7ed88ec-1027-4466-86b7-449cd95afb8c.jpg">
+                        <img src="img/f21c4830-a543-4a63-a35b-90db9e851ba5.jpg">
+                    </div>
+                    <button class="prev" onclick="moveSlide(-1,'carousel-aluguel')">&#10094;</button>
+                    <button class="next" onclick="moveSlide(1,'carousel-aluguel')">&#10095;</button>
+                </div>
+                <h3>Aluguel e Vendas de Tendas</h3>
+                <p>Tendas piramidais e sanfonadas para festas e eventos corporativos.</p>
+            </article>
+
+            <!-- CARD 3 -->
+            <article class="card">
+                <div class="carousel">
+                    <div class="carousel-inner" id="carousel-projetos">
+                        <img src="img/IMG_2843.png" class="active">
+                        <img src="img/IMG_2841.png">
+                        <img src="img/IMG_2845.png">
+                        <img src="img/IMG_2846.png">
+                        <img src="img/7d63ecfa-407a-4e9d-a8f5-fa04968ac668.jpg">
+                        <img src="img/d2ff7a42-9a33-4752-a28b-aede1e354ad9.jpg">
+                        <img src="img/e02b298d-b1c7-416b-84c3-a24e33e346d9.jpg">
+                        <img src="img/ae047b13-dce5-402b-a532-2f3c8f554029.jpg">
+                    </div>
+                    <button class="prev" onclick="moveSlide(-1,'carousel-projetos')">&#10094;</button>
+                    <button class="next" onclick="moveSlide(1,'carousel-projetos')">&#10095;</button>
+                </div>
+                <h3>Projetos Especiais</h3>
+                <p>Coberturas sob medida para garagens, áreas gourmet e fachadas.</p>
+            </article>
+
+        </div>
+
+        <!-- HISTÓRIA -->
+        <section class="historia">
+            <h1>Nossa História</h1>
+            <p>
+                Somos uma empresa especializada na venda, aluguel, reforma e instalação de toldos e tendas, com fabricação própria em Campo Grande/MS. Trabalhamos com excelência, qualidade e atendimento diferenciado para garantir a satisfação dos nossos clientes.
+            </p>
+        </section>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-box">
+                <h3>RD Toldos e Tendas</h3>
+                <p>Referência em Campo Grande/MS em coberturas.</p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Endereço</h3>
+                <p>Rua Lagoa Grande, 82<br>Lagoa Park - Campo Grande/MS</p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Contato</h3>
+                <p><i class="fas fa-envelope"></i> rdtoldos@hotmail.com</p>
+                <p><i class="fas fa-phone"></i> (67) 3386-0909</p>
+                <p><i class="fab fa-whatsapp"></i> (67) 99294-2289</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
